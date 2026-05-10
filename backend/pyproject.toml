@@ -1,0 +1,28 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai",
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "python-dotenv",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "plotly",
+    "resend",
+    "python-jose[cryptography]",
+    "passlib[bcrypt]",
+    "email-validator",
+    "bcrypt>=5.0.0",
+    "iyzipay",
+    "psycopg2>=2.9.9",
+    "requests>=2.33.1",
+    "modal>=1.4.2",
+]
+
